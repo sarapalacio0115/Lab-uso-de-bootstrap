@@ -1,0 +1,21 @@
+body {
+    background: white;
+    font-family: sans-serif;
+}
+
+footer i {
+    transition: 0.3s;
+}
+
+footer i:hover {
+    color: pink;
+}
+
+.list-group-item {
+    font-size: 1.1rem;
+}
+
+.delete-btn:hover {
+    background-color: #b00020 !important;
+    color: white !important;
+}
